@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1927A",
+  "problemTitle": "1927A - Make it White",
+  "problemUrl": "https://codeforces.com/contest/1927/problem/A",
+  "contestId": "1927",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401820436",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-13T12:12:35.783Z"
+  }
+}
