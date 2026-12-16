@@ -60,4 +60,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [26B](https://codeforces.com/contest/26/problem/B) | [26B - 26B - Regular Bracket Sequence](Codeforces/26/26B - 26B - Regular Bracket Sequence) | `C++20 (GCC 13-64)` | - | - | 2026-11-11 |
 | Codeforces | [1831A](https://codeforces.com/contest/1831/problem/A) | [1831A - 1831A - Twin Permutations](Codeforces/1831/1831A - 1831A - Twin Permutations) | `C++20 (GCC 13-64)` | - | - | 2026-11-20 |
 | Codeforces | [1927A](https://codeforces.com/contest/1927/problem/A) | [1927A - 1927A - Make it White](Codeforces/1927/1927A - 1927A - Make it White) | `C++20 (GCC 13-64)` | - | - | 2026-12-13 |
+| Codeforces | [489C](https://codeforces.com/contest/489/problem/C) | [489C - 489C - Given Length and Sum of Digits...](Codeforces/489/489C - 489C - Given Length and Sum of Digits...) | `C++20 (GCC 13-64)` | - | - | 2026-12-16 |
 <!-- cpbase-table-end -->
