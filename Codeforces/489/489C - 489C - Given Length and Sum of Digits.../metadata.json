@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "489C",
+  "problemTitle": "489C - Given Length and Sum of Digits...",
+  "problemUrl": "https://codeforces.com/contest/489/problem/C",
+  "contestId": "489",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "401992664",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-16T17:58:37.289Z"
+  }
+}
