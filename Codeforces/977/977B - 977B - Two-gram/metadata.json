@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "977B",
+  "problemTitle": "977B - Two-gram",
+  "problemUrl": "https://codeforces.com/contest/977/problem/B",
+  "contestId": "977",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "402501432",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-16T18:00:04.046Z"
+  }
+}
