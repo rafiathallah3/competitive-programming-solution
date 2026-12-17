@@ -62,4 +62,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [1927A](https://codeforces.com/contest/1927/problem/A) | [1927A - 1927A - Make it White](Codeforces/1927/1927A - 1927A - Make it White) | `C++20 (GCC 13-64)` | - | - | 2026-12-13 |
 | Codeforces | [489C](https://codeforces.com/contest/489/problem/C) | [489C - 489C - Given Length and Sum of Digits...](Codeforces/489/489C - 489C - Given Length and Sum of Digits...) | `C++20 (GCC 13-64)` | - | - | 2026-12-16 |
 | Codeforces | [977B](https://codeforces.com/contest/977/problem/B) | [977B - 977B - Two-gram](Codeforces/977/977B - 977B - Two-gram) | `C++20 (GCC 13-64)` | - | - | 2026-12-16 |
+| Codeforces | [1389A](https://codeforces.com/contest/1389/problem/A) | [1389A - 1389A - LCM Problem](Codeforces/1389/1389A - 1389A - LCM Problem) | `C++20 (GCC 13-64)` | - | - | 2026-12-17 |
 <!-- cpbase-table-end -->
