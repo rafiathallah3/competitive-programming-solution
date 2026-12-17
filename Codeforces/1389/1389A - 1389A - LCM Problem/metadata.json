@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "1389A",
+  "problemTitle": "1389A - LCM Problem",
+  "problemUrl": "https://codeforces.com/contest/1389/problem/A",
+  "contestId": "1389",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "402567419",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-17T10:45:05.284Z"
+  }
+}
