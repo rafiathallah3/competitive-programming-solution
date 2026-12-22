@@ -64,4 +64,5 @@ Automated solution tracker powered by **[CPBase](https://github.com/)**.
 | Codeforces | [977B](https://codeforces.com/contest/977/problem/B) | [977B - 977B - Two-gram](Codeforces/977/977B - 977B - Two-gram) | `C++20 (GCC 13-64)` | - | - | 2026-12-16 |
 | Codeforces | [1389A](https://codeforces.com/contest/1389/problem/A) | [1389A - 1389A - LCM Problem](Codeforces/1389/1389A - 1389A - LCM Problem) | `C++20 (GCC 13-64)` | - | - | 2026-12-17 |
 | Codeforces | [2304A](https://codeforces.com/contest/2304/problem/A) | [2304A - A - Tired Knights](Codeforces/2304/2304A - A - Tired Knights) | `C++20 (GCC 13-64)` | - | - | 2026-12-22 |
+| Codeforces | [2304B](https://codeforces.com/contest/2304/problem/B) | [2304B - B - The Last Piece](Codeforces/2304/2304B - B - The Last Piece) | `C++20 (GCC 13-64)` | - | - | 2026-12-22 |
 <!-- cpbase-table-end -->
