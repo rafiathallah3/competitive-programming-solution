@@ -7,8 +7,8 @@
 ## Submission Details
 
 - **Status:** Accepted
-- **Language:** C++20 (GCC 13-64)
-- **Submitted At:** Tue, 22 Dec 2026 16:56:24 GMT
+- **Language:** C++17 (GCC 7-32)
+- **Submitted At:** Tue, 22 Dec 2026 17:50:55 GMT
 
 ---
 *Generated automatically with [CPBase](https://github.com/)*
