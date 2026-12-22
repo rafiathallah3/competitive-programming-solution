@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2304C",
+  "problemTitle": "C - Minimum Difference",
+  "problemUrl": "https://codeforces.com/contest/2304/problem/C",
+  "contestId": "2304",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "403275736",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-22T16:56:24.491Z"
+  }
+}
