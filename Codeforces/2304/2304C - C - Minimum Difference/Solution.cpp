@@ -1,106 +1,49 @@
-/*
-Author: rafia
-Problem: Minimum Distance
-Link: https://codeforces.com/contest/2304/problem/C
-Created: 2026-12-22 23:21:33
-*/
-
 #include <bits/stdc++.h>
 using namespace std;
 
-// Type definitions
-using ll = long long;
-using ull = unsigned long long;
-using ld = long double;
-using pii = pair<int, int>;
-using pll = pair<ll, ll>;
-using vi = vector<int>;
-using vll = vector<ll>;
-using vvi = vector<vector<int>>;
-using vvll = vector<vector<ll>>;
-using vpii = vector<pii>;
-using vpll = vector<pll>;
-
-// Shortcuts & Macros
-#define endl '\n'
-#define pb push_back
-#define eb emplace_back
-#define mp make_pair
-#define fi first
-#define se second
-#define all(x) (x).begin(), (x).end()
-#define rall(x) (x).rbegin(), (x).rend()
-#define sz(x) static_cast<int>((x).size())
-#define rep(i, a, b) for (int i = (a); i < (b); ++i)
-#define per(i, a, b) for (int i = (b) - 1; i >= (a); --i)
-#define forn(i, n) rep(i, 0, n)
-#define forr(i, n) per(i, 0, n)
-
-// Constants
-const int INF = 1e9 + 7;
-const ll LINF = 1e18 + 7;
-const int MOD = 1e9 + 7; // 998244353
-const ld PI = acos(-1.0);
-const ld EPS = 1e-9;
-const int dx[4] = {1, 0, -1, 0}, dy[4] = {0, 1, 0, -1};
-const int d8x[8] = {-1, -1, -1, 0, 0, 1, 1, 1},
-          d8y[8] = {-1, 0, 1, -1, 1, -1, 0, 1};
-
-// Min / Max helpers
-template <typename T> bool chmin(T &a, const T &b) {
-    if (b < a) {
-        a = b;
-        return true;
-    }
-    return false;
-}
-template <typename T> bool chmax(T &a, const T &b) {
-    if (a < b) {
-        a = b;
-        return true;
-    }
-    return false;
-}
-
-// Debugging
-#ifdef LOCAL
-#define debug(x) cerr << #x << " = " << (x) << '\n'
-#else
-#define debug(...)
-#endif
-
 void solve() {
-    ll n, s;
+    long long n, s;
     cin >> n >> s;
 
-    ll hasilSemua = n * (n + 1) / 2;
-    if (s < hasilSemua) {
-        cout << -1 << endl;
+    long long sum = n * (n + 1) / 2;
+
+    if (s < sum) {
+        cout << -1 << '\n';
         return;
     }
 
-    ll sisa = s - hasilSemua;
-    ll extraTambahan = sisa / n;
-    ll sisaTambahan = sisa % n;
+    long long extra = s - sum;
 
-    rep(i, 0, n) {
-        ll angka = i + 1 + extraTambahan;
-        if (i >= n - sisaTambahan) {
-            angka++;
+    long long q = extra / n;
+    long long r = extra % n;
+
+    vector<long long> arr;
+
+    for (int i = 1; i <= n; i++) {
+        long long val = i + q;
+
+        if (i > n - r) {
+            val++;
         }
 
-        cout << angka << (i == n - 1 ? '\n' : ' ');
+        arr.push_back(val);
     }
+
+    for (auto x : arr) {
+        cout << x << " ";
+    }
+
+    cout << '\n';
 }
 
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int tc = 1;
-    cin >> tc;
-    for (int t = 1; t <= tc; ++t) {
-        // cout << "Case #" << t << ": ";
+    int t;
+    cin >> t;
+
+    while (t--) {
         solve();
     }
 
