@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2304B",
+  "problemTitle": "B - The Last Piece",
+  "problemUrl": "https://codeforces.com/contest/2304/problem/B",
+  "contestId": "2304",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "403260826",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-22T16:12:04.221Z"
+  }
+}
