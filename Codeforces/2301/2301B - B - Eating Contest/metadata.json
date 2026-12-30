@@ -1,0 +1,21 @@
+{
+  "platform": "codeforces",
+  "problemId": "2301B",
+  "problemTitle": "B - Eating Contest",
+  "problemUrl": "https://codeforces.com/contest/2301/problem/B",
+  "contestId": "2301",
+  "rating": null,
+  "tags": [
+    "Codeforces"
+  ],
+  "timeLimit": null,
+  "memoryLimit": null,
+  "submission": {
+    "submissionId": "404119439",
+    "verdict": "Accepted",
+    "language": "C++20 (GCC 13-64)",
+    "executionTime": null,
+    "memoryUsed": null,
+    "submittedAt": "2026-12-30T10:36:07.230Z"
+  }
+}
